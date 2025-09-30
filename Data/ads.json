@@ -1,0 +1,46 @@
+[
+  {
+    "Id": "78eae11c-ce12-4e06-adc0-9e3d2857ed78",
+    "Title": "\u05E0\u05E4\u05EA\u05D7\u05D4 \u05D4\u05D4\u05E8\u05E9\u05DE\u05D4",
+    "Description": "\u05E7\u05D5\u05E8\u05E1 AI",
+    "Price": 1000,
+    "Category": "General",
+    "Latitude": 32.20902935689257,
+    "Longitude": 34.85579612698062,
+    "CreatedAt": "2025-09-29T22:34:47.1517831Z",
+    "Owner": "anonymous"
+  },
+  {
+    "Id": "1ba5c7a3-6abc-4f7a-9df7-ef72437f6f48",
+    "Title": "\u05E8\u05D9\u05D4\u05D5\u05D8 \u05D2\u05DF",
+    "Description": "\u05D7\u05D3\u05E9",
+    "Price": 700,
+    "Category": "For Sale",
+    "Latitude": 32.18067934134326,
+    "Longitude": 34.843253146306004,
+    "CreatedAt": "2025-09-30T18:08:13.8160528Z",
+    "Owner": "anonymous"
+  },
+  {
+    "Id": "328a0bee-9be8-4a44-aea1-b9e2fa6b13c1",
+    "Title": "\u05DE\u05E0\u05E7\u05D4 \u05DC\u05E4\u05D9 \u05E9\u05E2\u05D5\u05EA",
+    "Description": "\u05DE\u05E0\u05E7\u05D4 \u05DE\u05E7\u05E6\u05D5\u05E2\u05D9",
+    "Price": 90,
+    "Category": "Services",
+    "Latitude": null,
+    "Longitude": null,
+    "CreatedAt": "2025-09-30T20:02:37.2585505Z",
+    "Owner": "anonymous"
+  },
+  {
+    "Id": "1ff7c2bf-d3fc-4a88-a5f9-9b290ff9203c",
+    "Title": "\u05D4\u05EA\u05E7\u05E0\u05EA \u05E1\u05D9\u05D1\u05D9\u05DD \u05D0\u05D5\u05E4\u05D8\u05D9\u05D9\u05DD",
+    "Description": "\u05DE\u05D4\u05D9\u05E8 \u05D1\u05D9\u05D5\u05EA\u05E8!!!",
+    "Price": 300,
+    "Category": "Services",
+    "Latitude": 32.154963682264366,
+    "Longitude": 34.8259371673361,
+    "CreatedAt": "2025-09-30T20:14:38.944914Z",
+    "Owner": "anonymous"
+  }
+]
